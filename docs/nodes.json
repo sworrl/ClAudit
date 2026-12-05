@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 10:48 UTC",
+ "updated": "2026-12-05 19:18 UTC",
  "passive": {
   "reporters": 1,
   "active_7d": 0,
@@ -27,7 +27,7 @@
   ]
  },
  "anon": {
-  "generated": "2026-12-05T10:45:20.288Z",
+  "generated": "2026-12-05T19:15:48.892Z",
   "active_window_min": 30,
   "retain_days": 8,
   "active": 0,
